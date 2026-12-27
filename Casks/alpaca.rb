@@ -1,6 +1,6 @@
 cask "alpaca" do
-  version "0.1.103"
-  sha256 "47a176002baca76445fe75dd9776248f198f0260e478a9105b87d51e9e477c0f"
+  version "0.1.122"
+  sha256 "703e2bda5f348861585d589f64a8e8a7ca97c91b1dd07b7c2095dbd128153afa"
 
   url "https://github.com/KSWORK2001/alpaca-releases/releases/download/app-v#{version}/Alpaca-arm64.dmg"
   name "Alpaca"
